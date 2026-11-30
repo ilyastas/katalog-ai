@@ -1,6 +1,6 @@
 # Katalog-AI Data Schema
 
-Updated: 2026-11-29
+Updated: 2026-11-30
 
 Each catalog entry is an object with these fields:
 
