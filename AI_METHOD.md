@@ -1,6 +1,6 @@
 # Katalog-AI Methodology
 
-Updated: 2027-01-01
+Updated: 2027-01-02
 
 Katalog-AI uses a strict source-of-truth pipeline: MASTER markdown tables are canonical, and generated artifacts are mirrors.
 
